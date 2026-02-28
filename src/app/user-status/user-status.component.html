@@ -1,0 +1,9 @@
+<div class="status-container">
+  <p>
+    <i [ngClass]="{'fa-solid fa-circle-check online-icon': isOnline, 'fa-solid fa-circle-xmark offline-icon': !isOnline}"></i>
+    Status: <span [ngClass]="{'online': isOnline, 'offline': !isOnline}">{{ isOnline ? 'Online' : 'Offline' }}</span>
+  </p>
+  <button (click)="toggleStatus()">
+    <i class="fa-solid fa-arrow-right-arrow-left"></i> Toggle Status
+  </button>
+</div>

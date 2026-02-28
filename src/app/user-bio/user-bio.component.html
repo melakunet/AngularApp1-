@@ -1,0 +1,15 @@
+<div class="bio-container">
+  <h3><i class="fa-solid fa-user"></i> Bio</h3>
+  <div *ngIf="!editing" class="bio-display">
+    <p>{{ bio }}</p>
+    <button (click)="editBio()">
+      <i class="fa-solid fa-pen-to-square"></i> Edit Bio
+    </button>
+  </div>
+  <div *ngIf="editing" class="bio-edit">
+    <textarea [(ngModel)]="editedBio"></textarea>
+    <button (click)="saveBio()" class="save-btn">
+      <i class="fa-solid fa-floppy-disk"></i> Save Bio
+    </button>
+  </div>
+</div>

@@ -1,0 +1,13 @@
+<div class="container">
+  <h1>User Profile Dashboard</h1>
+  <app-user-card [user]="user"></app-user-card>
+  <app-user-status [isOnline]="user.isOnline" (statusChange)="onStatusChange($event)"></app-user-status>
+  <app-user-bio [bio]="user.bio" (bioChange)="onBioChange($event)"></app-user-bio>
+</div>
+
+<footer class="app-footer">
+  <p>Angular Assignment | Trios College | By Etefworkie Melaku</p>
+</footer>
+
+
+
